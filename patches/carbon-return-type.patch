@@ -1,0 +1,10 @@
+--- a/src/Carbon/Traits/Timestamp.php
++++ b/src/Carbon/Traits/Timestamp.php
+@@ -16,6 +16,7 @@ trait Timestamp
+      *
+      * @return static
+      */
++    #[\ReturnTypeWillChange]
+     public static function createFromTimestamp($timestamp, $tz = null)
+     {
+         return static::createFromTimestampUTC($timestamp)->setTimezone($tz);
